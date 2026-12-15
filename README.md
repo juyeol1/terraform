@@ -39,7 +39,7 @@ Claude 스킬 도서관. 유용한 스킬을 모아 정리하고, 다른 프로�
 | [ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips) | 10.4k | Claude Code 팁 45+ 개, 스킬 9개 (handoff, half-clone, review-claudemd, gha 등) | All Rights Reserved: 복사·재배포 불가. 원본에서 직접 설치 |
 | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 60.0k | Claude Code 도구·스킬·훅 큐레이션 목록 | 스킬이 아니라 목록. 수집 후보 찾을 때 참고 |
 
-수집할 분류와 우선순위: [docs/categories.md](docs/categories.md)
+운영 방법: [docs/guide.md](docs/guide.md) · 수집할 분류와 우선순위: [docs/categories.md](docs/categories.md)
 
 ## 에이전트 프로필
 

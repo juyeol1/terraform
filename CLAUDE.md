@@ -15,6 +15,11 @@
 
 세션 시작부터 `caveman` 스킬(skills/caveman/SKILL.md) 규칙으로 응답한다.
 
+## 정형 요청 (docs/guide.md)
+
+- "도서관 현황": 분류별 보유 스킬 수, 빈 분류, 프로필 목록, 최근 커밋 5개를 표로.
+- "업데이트 확인": README 출처 커밋과 원본 저장소 최신 커밋 비교 (`git ls-remote <url> HEAD`). 바뀐 출처만 보고, 갱신은 승인 후.
+
 ## 후보 찾기 (관리인 절차)
 
 1. 1차 출처: [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) README.
