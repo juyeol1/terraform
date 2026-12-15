@@ -13,6 +13,8 @@ Claude 스킬 도서관. 유용한 스킬을 모아 정리하고, 다른 프로�
 
 외부 스킬의 라이선스는 [licenses/](licenses/)에 있다 (caveman: Apache-2.0).
 
+수집할 분류와 우선순위: [docs/categories.md](docs/categories.md)
+
 ## 에이전트 프로필
 
 `agents/<에이전트>.txt` = 그 에이전트가 가져갈 스킬 목록.
