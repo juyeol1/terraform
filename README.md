@@ -29,8 +29,47 @@ Claude 스킬 도서관. 유용한 스킬을 모아 정리하고, 다른 프로�
 | [slack-gif-creator](skills/slack-gif-creator/SKILL.md) | 글쓰기·커뮤니케이션 | Slack용 애니메이션 GIF 제작 | 〃 |
 | [academy-guide](skills/academy-guide/SKILL.md) | 리서치·지식 | Claude 사용법 질문에 Claude Academy 강의 추천 | 〃 |
 | [discernment-nudge](skills/discernment-nudge/SKILL.md) | 리서치·지식 | 답변 후 사실·가정 점검용 후속 질문 2~3개 제시 | 〃 |
+| [brainstorming](skills/brainstorming/SKILL.md) | 개발 워크플로 | 구현 전 아이디어를 질문으로 다듬어 설계로 | [obra/superpowers](https://github.com/obra/superpowers) @ `522986d` |
+| [writing-plans](skills/writing-plans/SKILL.md) | 개발 워크플로 | 설계를 작은 단위 구현 계획으로 작성 | 〃 |
+| [executing-plans](skills/executing-plans/SKILL.md) | 개발 워크플로 | 계획을 단계별로 실행하고 체크포인트에서 검토 | 〃 |
+| [subagent-driven-development](skills/subagent-driven-development/SKILL.md) | 개발 워크플로 | 작업마다 서브에이전트로 구현 + 리뷰 | 〃 |
+| [dispatching-parallel-agents](skills/dispatching-parallel-agents/SKILL.md) | 개발 워크플로 | 독립 작업 여러 개를 병렬 에이전트로 | 〃 |
+| [test-driven-development](skills/test-driven-development/SKILL.md) | 개발 워크플로 | RED-GREEN-REFACTOR TDD | 〃 |
+| [systematic-debugging](skills/systematic-debugging/SKILL.md) | 개발 워크플로 | 4단계 근본원인 디버깅 | 〃 |
+| [verification-before-completion](skills/verification-before-completion/SKILL.md) | 개발 워크플로 | 완료 선언 전 실제 검증 강제 | 〃 |
+| [requesting-code-review](skills/requesting-code-review/SKILL.md) | 코드 리뷰·품질 | 구현 후 리뷰 요청 절차 | 〃 |
+| [receiving-code-review](skills/receiving-code-review/SKILL.md) | 코드 리뷰·품질 | 리뷰 피드백을 검증하며 반영 | 〃 |
+| [using-git-worktrees](skills/using-git-worktrees/SKILL.md) | Git·협업 | 작업별 격리 worktree | 〃 |
+| [finishing-a-development-branch](skills/finishing-a-development-branch/SKILL.md) | Git·협업 | 브랜치 마무리: 머지·PR·정리 선택 | 〃 |
+| [writing-skills](skills/writing-skills/SKILL.md) | 도서관 | 스킬 작성·테스트 방법론 | 〃 |
+| [caveman-commit](skills/caveman-commit/SKILL.md) | Git·협업 | 짧고 정확한 커밋 메시지 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) @ `c5fea1e` |
+| [caveman-review](skills/caveman-review/SKILL.md) | 코드 리뷰·품질 | 한 줄씩 간결한 코드 리뷰 코멘트 | 〃 |
+| [caveman-evidence-review](skills/caveman-evidence-review/SKILL.md) | 코드 리뷰·품질 | 근거 기반 리뷰: 주장마다 증거 확인 | 〃 |
+| [investigate-first](skills/investigate-first/SKILL.md) | 개발 워크플로 | 고치기 전에 먼저 조사 | 〃 |
+| [surgical-patch](skills/surgical-patch/SKILL.md) | 개발 워크플로 | 최소 범위 수정 | 〃 |
+| [safe-refactor](skills/safe-refactor/SKILL.md) | 개발 워크플로 | 동작 보존 리팩터링 | 〃 |
+| [verify-and-stop](skills/verify-and-stop/SKILL.md) | 개발 워크플로 | 검증 후 멈추기, 범위 확장 금지 | 〃 |
+| [lean-build](skills/lean-build/SKILL.md) | 개발 워크플로 | 필요한 것만 구현 (YAGNI) | 〃 |
+| [migration](skills/migration/SKILL.md) | 개발 워크플로 | 안전한 마이그레이션 절차 | 〃 |
+| [differential-review](skills/differential-review/SKILL.md) | 보안 | 변경분(diff) 보안 리뷰 | [trailofbits/skills](https://github.com/trailofbits/skills) @ `c8b8821` |
+| [sharp-edges](skills/sharp-edges/SKILL.md) | 보안 | 위험한 API·설정 패턴 탐지 | 〃 |
+| [supply-chain-risk-auditor](skills/supply-chain-risk-auditor/SKILL.md) | 보안 | 의존성 공급망 위험 점검 | 〃 |
+| [semgrep-rule-creator](skills/semgrep-rule-creator/SKILL.md) | 보안 | Semgrep 규칙 작성 | 〃 |
+| [property-based-testing](skills/property-based-testing/SKILL.md) | 코드 리뷰·품질 | 속성 기반 테스트 작성 | 〃 |
+| [mutation-testing](skills/mutation-testing/SKILL.md) | 코드 리뷰·품질 | 뮤테이션 테스트로 테스트 품질 측정 | 〃 |
+| [review-walkthrough](skills/review-walkthrough/SKILL.md) | 코드 리뷰·품질 | 변경 사항 리뷰 워크스루 | 〃 |
+| [modern-python](skills/modern-python/SKILL.md) | 도메인 특화 | 현대 Python 도구·관례 (uv, ruff 등) | 〃 |
+| [terrashark](skills/terrashark/SKILL.md) | 인프라·DevOps | Terraform/OpenTofu 환각·실수 방지 워크플로 | [LukasNiessen/terrashark](https://github.com/LukasNiessen/terrashark) @ `21f2c18` |
+| [aws-cdk-development](skills/aws-cdk-development/SKILL.md) | 인프라·DevOps | AWS CDK 개발 모범 사례 ※AWS MCP 권장 | [zxkane/aws-skills](https://github.com/zxkane/aws-skills) @ `68530c6` |
+| [aws-sst-development](skills/aws-sst-development/SKILL.md) | 인프라·DevOps | SST 서버리스 개발 ※AWS MCP 권장 | 〃 |
+| [aws-serverless-eda](skills/aws-serverless-eda/SKILL.md) | 인프라·DevOps | AWS 서버리스·이벤트 기반 설계 ※AWS MCP 권장 | 〃 |
+| [aws-cost-operations](skills/aws-cost-operations/SKILL.md) | 인프라·DevOps | AWS 비용 분석·최적화 ※AWS MCP 권장 | 〃 |
+| [aws-mcp-setup](skills/aws-mcp-setup/SKILL.md) | 인프라·DevOps | 위 AWS 스킬용 MCP 서버 설정 | 〃 |
+| [aws-agentic-ai](skills/aws-agentic-ai/SKILL.md) | AI·에이전트 개발 | AWS Bedrock AgentCore 에이전트 개발 ※AWS MCP 권장 | 〃 |
 
-외부 스킬의 라이선스는 [licenses/](licenses/)에 있다 (caveman, anthropics: Apache-2.0). anthropics 스킬은 폴더마다 `LICENSE.txt`도 들어 있다.
+외부 스킬의 라이선스는 [licenses/](licenses/)에 있다. caveman·anthropics: Apache-2.0, superpowers·terrashark·aws-skills: MIT, trailofbits: CC-BY-SA-4.0 (수정·재배포 시 같은 라이선스 유지).
+
+superpowers 스킬끼리는 서로를 참조한다 (원본의 `superpowers:` 접두사는 제거함). 함께 가져가는 것을 권장. anthropics 스킬은 폴더마다 `LICENSE.txt`도 들어 있다.
 
 ## 참고 자료 (스킬로 보관하지 않음)
 

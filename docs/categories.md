@@ -18,17 +18,17 @@
 
 ## 카테고리 (우선순위순)
 
-`분류` 열은 README 스킬 목록 표의 `분류` 값으로 쓴다.
+`분류` 열은 README 스킬 목록 표의 `분류` 값으로 쓴다. 정확한 보유 현황은 README 스킬 목록이 기준.
 
 ### 1순위: 모든 프로젝트 공통
 
 | 분류 | 범위 | 보유 | 후보 출처 (검증 전) |
 |---|---|---|---|
 | 토큰 절약 | 응답 압축, 읽기 최소화, 컨텍스트 관리 | caveman, ultracave, megacave | JuliusBrussee/caveman 의 caveman-compress, investigate-first |
-| 개발 워크플로 | 계획 → 구현 → 검증 절차, TDD, 디버깅·근본원인 추적, 리팩터링 | — | obra/superpowers, caveman 저장소의 surgical-patch·safe-refactor·verify-and-stop |
-| 코드 리뷰·품질 | 리뷰 체크리스트, 테스트 작성, 린트 기준 | — | caveman-review, obra/superpowers |
-| Git·협업 | 커밋 메시지, PR 작성, 체인지로그 | — | caveman-commit, ComposioHQ changelog-generator |
-| 도서관 | 스킬 찾기·설치·제작 | skill-librarian | anthropics/skills 의 skill-creator |
+| 개발 워크플로 | 계획 → 구현 → 검증 절차, TDD, 디버깅·근본원인 추적, 리팩터링 | 14 (superpowers, caveman) | obra/superpowers, caveman 저장소의 surgical-patch·safe-refactor·verify-and-stop |
+| 코드 리뷰·품질 | 리뷰 체크리스트, 테스트 작성, 린트 기준 | 8 | caveman-review, obra/superpowers |
+| Git·협업 | 커밋 메시지, PR 작성, 체인지로그 | 3 | caveman-commit, ComposioHQ changelog-generator |
+| 도서관 | 스킬 찾기·설치·제작 | skill-librarian, skill-creator, writing-skills | anthropics/skills 의 skill-creator |
 
 ### 2순위: 프로젝트 유형별
 
