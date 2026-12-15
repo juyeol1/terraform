@@ -39,6 +39,7 @@
 | 문서 처리 | docx · pdf · pptx · xlsx 생성·편집 | anthropics/skills (공식) |
 | 데이터·분석 | CSV 요약, SQL, 시각화 | sanjay3290/ai-skills (postgres), coffeefuelbump/csv-data-summarizer |
 | 프런트엔드·디자인 | UI 품질, 디자인 시스템 | Nutlope/hallmark, anthropics/skills frontend-design |
+| AI·에이전트 개발 | Claude API·SDK, MCP 서버 제작 | anthropics/skills |
 
 ### 3순위: 필요할 때만
 
