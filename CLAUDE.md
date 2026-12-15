@@ -15,6 +15,15 @@
 
 세션 시작부터 `caveman` 스킬(skills/caveman/SKILL.md) 규칙으로 응답한다.
 
+## 후보 찾기 (관리인 절차)
+
+1. 1차 출처: [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) README.
+   `curl -fsSL https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/HEAD/README.md` 로 받아
+   docs/categories.md 의 빈 분류에 맞는 섹션만 grep 해서 본다 (전체 읽기 금지, 900줄+).
+   주요 섹션: Skills, Agent Orchestration, Security, Memory & Context Persistence, Design & UI/UX, Writing & Prose Quality, Infrastructure & DevOps, Testing, Linting.
+2. 2차: GitHub 검색 (`gh api search/repositories`, 별점순), 공식 anthropics 저장소.
+3. 후보마다 별점·최근 업데이트·라이선스 확인 후 사용자에게 제시. 목록 항목 중 스킬이 아닌 것(앱, 훅, 상태줄 등)은 제외.
+
 ## 스킬 추가 규칙
 
 1. 위치: `skills/<이름>/SKILL.md` (+ 선택: `scripts/`, `references/`, `assets/`).
