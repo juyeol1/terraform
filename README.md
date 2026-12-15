@@ -1,14 +1,14 @@
 # skills
 
-Claude 스킬 모음집
+Claude 스킬 도서관. 유용한 스킬을 모아 정리하고, 다른 프로젝트로 필요한 것만 가져간다.
 
 ## 스킬 목록
 
-| 스킬 | 설명 | 출처 |
-|---|---|---|
-| [caveman](skills/caveman/SKILL.md) | 간결 응답: 결론 먼저, 군더더기 제거, 기술 정보는 그대로 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) @ `c5fea1e` |
-| [ultracave](skills/ultracave/SKILL.md) | caveman보다 더 압축한 모드 | 〃 |
-| [megacave](skills/megacave/SKILL.md) | 한문(文言) 스타일 최대 압축 모드 | 〃 |
+| 스킬 | 분류 | 설명 | 출처 |
+|---|---|---|---|
+| [caveman](skills/caveman/SKILL.md) | 토큰 절약 | 간결 응답: 결론 먼저, 군더더기 제거, 기술 정보는 그대로 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) @ `c5fea1e` |
+| [ultracave](skills/ultracave/SKILL.md) | 토큰 절약 | caveman보다 더 압축한 모드 | 〃 |
+| [megacave](skills/megacave/SKILL.md) | 토큰 절약 | 한문(文言) 스타일 최대 압축 모드 | 〃 |
 
 외부 스킬의 라이선스는 [licenses/](licenses/)에 있다 (caveman: Apache-2.0).
 
@@ -17,12 +17,14 @@ Claude 스킬 모음집
 - 이 저장소: `.claude/skills/` 링크로 자동 로드, `CLAUDE.md`로 caveman 기본 적용.
 - 끄기: "stop caveman" / "normal mode". 모드 전환: `/ultracave`, `/megacave`.
 
-## 다른 프로젝트에 설치 (Claude Code)
+## 다른 프로젝트로 가져가기
 
 ```bash
 git clone https://github.com/juyeol1/skills.git ~/skills
-mkdir -p ~/.claude/skills
-for s in caveman ultracave megacave; do ln -s ~/skills/skills/$s ~/.claude/skills/$s; done
+~/skills/install.sh --list                          # 스킬 목록
+~/skills/install.sh ~/my-project caveman ultracave  # 프로젝트에 복사 (.claude/skills/)
+~/skills/install.sh --global caveman                # 모든 프로젝트 (~/.claude/skills/)
+~/skills/install.sh ~/my-project --all              # 전부
 ```
 
 훅·상태줄·자동 활성화까지 포함한 원본 플러그인 전체 설치:
