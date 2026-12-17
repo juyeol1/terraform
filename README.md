@@ -93,7 +93,8 @@ superpowers 스킬끼리는 서로를 참조한다 (원본의 `superpowers:` 접
 
 ## 사용
 
-- 이 저장소: `.claude/skills/` 링크로 자동 로드 (caveman, ultracave, megacave, skill-librarian, bro, thinking-partner), `CLAUDE.md`로 caveman 기본 적용.
+- 이 저장소: `.claude/skills/` 링크로 자동 로드 (skill-librarian, bro, thinking-partner).
+- caveman: `.claude/settings.json`으로 원본 플러그인 자동 설치 (세션 시작 시 자동 활성화, 서브에이전트에도 적용, `/caveman-stats`). Node 18+ 필요. 플러그인이 안 돌면 `CLAUDE.md` 규칙으로 대체.
 - 끄기: "stop caveman" / "normal mode". 모드 전환: `/ultracave`, `/megacave`.
 
 ## 다른 프로젝트로 가져가기
