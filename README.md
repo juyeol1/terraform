@@ -29,6 +29,8 @@ Claude 스킬 도서관. 유용한 스킬을 모아 정리하고, 다른 프로�
 | [slack-gif-creator](skills/slack-gif-creator/SKILL.md) | 글쓰기·커뮤니케이션 | Slack용 애니메이션 GIF 제작 | 〃 |
 | [academy-guide](skills/academy-guide/SKILL.md) | 리서치·지식 | Claude 사용법 질문에 Claude Academy 강의 추천 | 〃 |
 | [discernment-nudge](skills/discernment-nudge/SKILL.md) | 리서치·지식 | 답변 후 사실·가정 점검용 후속 질문 2~3개 제시 | 〃 |
+| [bro](skills/bro/SKILL.md) | 글쓰기·커뮤니케이션 | `/bro`: 직전 답변(또는 붙여넣은 글)을 쉬운 말로 다시 설명 | [luchasarie/bro-skill](https://github.com/luchasarie/bro-skill) @ `6c08e7e` |
+| [thinking-partner](skills/thinking-partner/SKILL.md) | 리서치·지식 | 의논 상대: 가정 반박, 멘탈 모델 150+로 결정·문제 정리 | [mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner) @ `ce95b62` |
 | [brainstorming](skills/brainstorming/SKILL.md) | 개발 워크플로 | 구현 전 아이디어를 질문으로 다듬어 설계로 | [obra/superpowers](https://github.com/obra/superpowers) @ `522986d` |
 | [writing-plans](skills/writing-plans/SKILL.md) | 개발 워크플로 | 설계를 작은 단위 구현 계획으로 작성 | 〃 |
 | [executing-plans](skills/executing-plans/SKILL.md) | 개발 워크플로 | 계획을 단계별로 실행하고 체크포인트에서 검토 | 〃 |
@@ -67,7 +69,7 @@ Claude 스킬 도서관. 유용한 스킬을 모아 정리하고, 다른 프로�
 | [aws-mcp-setup](skills/aws-mcp-setup/SKILL.md) | 인프라·DevOps | 위 AWS 스킬용 MCP 서버 설정 | 〃 |
 | [aws-agentic-ai](skills/aws-agentic-ai/SKILL.md) | AI·에이전트 개발 | AWS Bedrock AgentCore 에이전트 개발 ※AWS MCP 권장 | 〃 |
 
-외부 스킬의 라이선스는 [licenses/](licenses/)에 있다. caveman·anthropics: Apache-2.0, superpowers·terrashark·aws-skills: MIT, trailofbits: CC-BY-SA-4.0 (수정·재배포 시 같은 라이선스 유지).
+외부 스킬의 라이선스는 [licenses/](licenses/)에 있다. caveman·anthropics: Apache-2.0, superpowers·terrashark·aws-skills·bro-skill·thinking-partner: MIT, trailofbits: CC-BY-SA-4.0 (수정·재배포 시 같은 라이선스 유지).
 
 superpowers 스킬끼리는 서로를 참조한다 (원본의 `superpowers:` 접두사는 제거함). 함께 가져가는 것을 권장. anthropics 스킬은 폴더마다 `LICENSE.txt`도 들어 있다.
 
@@ -91,7 +93,7 @@ superpowers 스킬끼리는 서로를 참조한다 (원본의 `superpowers:` 접
 
 ## 사용
 
-- 이 저장소: `.claude/skills/` 링크로 자동 로드, `CLAUDE.md`로 caveman 기본 적용.
+- 이 저장소: `.claude/skills/` 링크로 자동 로드 (caveman, ultracave, megacave, skill-librarian, bro, thinking-partner), `CLAUDE.md`로 caveman 기본 적용.
 - 끄기: "stop caveman" / "normal mode". 모드 전환: `/ultracave`, `/megacave`.
 
 ## 다른 프로젝트로 가져가기
