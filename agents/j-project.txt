@@ -1,0 +1,16 @@
+# J 프로젝트: 설계·계획, Python 구현, TDD, 보안 검토 (STEP 0~1)
+caveman
+skill-librarian
+brainstorming
+writing-plans
+executing-plans
+subagent-driven-development
+test-driven-development
+systematic-debugging
+verification-before-completion
+requesting-code-review
+receiving-code-review
+modern-python
+differential-review
+sharp-edges
+supply-chain-risk-auditor

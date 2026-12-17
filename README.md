@@ -90,6 +90,7 @@ superpowers 스킬끼리는 서로를 참조한다 (원본의 `superpowers:` 접
 |---|---|---|
 | [default](agents/default.txt) | 모든 프로젝트 공통 (토큰 절약, 도서관 연결) | caveman, skill-librarian |
 | [web](agents/web.txt) | 웹 개발: UI 디자인·구현, 브라우저 테스트, 디버깅, 웹 보안 | caveman, skill-librarian, frontend-design, web-artifacts-builder, theme-factory, webapp-testing, test-driven-development, systematic-debugging, verification-before-completion, sharp-edges |
+| [j-project](agents/j-project.txt) | J 프로젝트: 설계·계획, Python 구현, TDD, 보안 검토 | caveman, skill-librarian, brainstorming, writing-plans, executing-plans, subagent-driven-development, test-driven-development, systematic-debugging, verification-before-completion, requesting-code-review, receiving-code-review, modern-python, differential-review, sharp-edges, supply-chain-risk-auditor |
 
 ## 사용
 
